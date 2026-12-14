@@ -1,0 +1,44 @@
+MK MODA KIMY — CATÁLOGO WEB 1.0
+=================================
+
+1. ABRIR EN TU PC
+Descomprime el ZIP completo en una carpeta. Abre index.html con Chrome o Edge.
+No necesitas instalar programas ni un servidor. El catálogo funciona sin conexión;
+solo WhatsApp y la publicación requieren internet.
+
+2. AGREGAR UN PRODUCTO (SIN CAMBIAR EL DISEÑO)
+- Copia la foto nueva dentro de la carpeta imagenes, por ejemplo mk-049.jpg.
+- Abre productos.js con Bloc de notas o Visual Studio Code.
+- Busca el comentario AGREGA NUEVOS BLOQUES AQUÍ, antes del cierre ];
+- Pega una línea como esta, con la coma final:
+  {"codigo":"MK-049","nombre":"Sandalia rosada","foto":"mk-049.jpg"},
+- Guarda el archivo y actualiza la página. Listo: se crea automáticamente otro anuncio.
+Cada código debe ser único. El nombre de foto debe coincidir exactamente con el archivo.
+Si la foto termina en .png o .jpeg, pon esa extensión también en el bloque.
+Para retirar un anuncio elimina su línea del archivo productos.js (y opcionalmente su foto).
+Para cambiar el precio/tallas generales, edita CONFIG al principio del mismo archivo.
+Opcional: un producto puede tener precio y tallas propios, así:
+  {"codigo":"MK-050","nombre":"Sandalia beige","foto":"mk-050.jpg","precio":35,"tallas":[36,37,38]},
+No se requiere cambiar index.html, estilos.css ni app.js para agregar anuncios.
+
+3. PUBLICACIÓN
+Esta es una web estática. Para un negocio y ventas por WhatsApp, no se recomienda
+publicarla en GitHub Pages: sus condiciones no permiten usarlo como alojamiento
+para comercio electrónico o sitios principalmente orientados a facilitar transacciones.
+https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits
+Puedes guardar el código en tu repositorio de MK Moda Kimy (desactiva GitHub Pages
+si vas a usar el repositorio como fuente de la tienda) y desplegar en un alojamiento
+apto para actividad comercial, por ejemplo Cloudflare Workers con archivos estáticos.
+https://developers.cloudflare.com/workers/static-assets/direct-upload/
+Sube los archivos y la carpeta imagenes preservando la estructura y con index.html
+en la raíz. Para actualizar, agrega la foto y modifica productos.js; publica los cambios
+con el mecanismo del alojamiento que elijas.
+
+4. DATOS Y ALCANCE
+48 anuncios a partir de 53 fotos (5 copias idénticas omitidas). Cada foto original
+distinta está representada, incluso las que muestran varios colores/modelos.
+Nombres descriptivos y códigos asignados para identificar cada imagen.
+Precio general S/30.00 por par; tallas 35,36,37,38,39; disponibilidad a confirmar.
+WhatsApp +51 901000214. Al tocar el enlace, el cliente puede enviar una consulta con
+el código y talla seleccionada. No hay inventario, cobro en línea ni panel de acceso.
+No se han inventado condiciones de envío, redes sociales ni políticas de venta.
